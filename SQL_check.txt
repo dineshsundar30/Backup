@@ -1,3 +1,5 @@
+https://notes.roadsidecoder.com/notes/postgres-tutorial
+
 -- create
 CREATE TABLE EMPLOYEE (
   empId INTEGER PRIMARY KEY,
